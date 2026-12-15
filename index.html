@@ -27,11 +27,12 @@
     <p>O Fé Diária não exige conta e não solicita nome, e-mail, telefone, localização precisa, fotos ou contatos. Preferências como tamanho da fonte e horário do lembrete ficam armazenadas localmente no dispositivo.</p>
 
     <h2>2. Publicidade e dados técnicos</h2>
-    <p>O aplicativo utiliza o Google AdMob para exibir anúncios não personalizados. O SDK pode tratar endereço IP para estimar localização aproximada, identificadores do dispositivo, interações com anúncios e com o aplicativo, dados de publicidade e informações de diagnóstico, como falhas e desempenho. Esses dados podem ser usados para exibir e medir anúncios, prevenir fraude, realizar análises e manter o funcionamento do serviço. O Fé Diária não usa esses dados para rastrear o usuário entre aplicativos e sites de outras empresas.</p>
-    <p>Quando exigido pela legislação aplicável, o aplicativo apresenta as opções de consentimento antes de solicitar anúncios. Mais informações estão disponíveis na <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</p>
+    <p>O aplicativo utiliza o Google AdMob para exibir anúncios não personalizados. O SDK pode tratar endereço IP para estimar localização aproximada, identificadores do dispositivo, interações com anúncios e com o aplicativo, dados de publicidade e informações de diagnóstico, como falhas e desempenho. Esses dados podem ser usados para exibir e medir anúncios, prevenir fraude, realizar análises e manter o funcionamento do serviço.</p>
+    <p>No iOS, o rastreamento entre apps e sites de outras empresas, incluindo o uso do identificador de publicidade do dispositivo (IDFA) pelo Google AdMob, depende da autorização de rastreamento do sistema. Você pode rever essa permissão em Ajustes › Privacidade e Segurança › Rastreamento. Os recursos de leitura e oração continuam disponíveis qualquer que seja sua escolha.</p>
+    <p>Quando o Google exige consentimento para anúncios, o aplicativo apresenta as opções antes de solicitar publicidade. A partir da versão 1.0.9, o item “Privacidade dos anúncios” aparece nas configurações do Fé Diária quando o Google exige acesso a essas opções. Mais informações estão disponíveis na <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</p>
 
     <h2>3. Liturgia, Bíblia e reflexão</h2>
-    <p>O aplicativo consulta serviços externos para obter textos da Liturgia e da Bíblia. O texto do Evangelho pode ser enviado à API Google Gemini para gerar a reflexão diária. Nome, e-mail, localização precisa e outras informações pessoais fornecidas pelo usuário não fazem parte dessas solicitações.</p>
+    <p>O aplicativo consulta serviços externos para obter textos da Liturgia e da Bíblia. Para gerar a reflexão diária, o app envia o texto do Evangelho e uma instrução de geração a um serviço hospedado na Cloudflare. Esse serviço encaminha a solicitação ao Google Gemini ou, quando configurada como alternativa, à API da OpenAI. A solicitação enviada ao provedor de IA contém o texto do Evangelho e a instrução gerada pelo app, sem campos de dados pessoais do usuário.</p>
 
     <h2>4. Notificações</h2>
     <p>As notificações são opcionais, solicitadas somente após a escolha do usuário e agendadas localmente pelo sistema operacional. A preferência pode ser alterada nas configurações do aplicativo.</p>
@@ -39,7 +40,7 @@
     <h2>5. Direitos e contato</h2>
     <p>O usuário pode redefinir o consentimento de publicidade nas configurações aplicáveis do dispositivo ou remover os dados locais desinstalando o aplicativo. Para dúvidas ou solicitações sobre privacidade, entre em contato pelo e-mail <strong>hebertribeiro3@gmail.com</strong>.</p>
 
-    <footer>Última atualização: Agosto de 2026</footer>
+    <footer>Última atualização em dezembro de 2026</footer>
   </main>
 </body>
 </html>
